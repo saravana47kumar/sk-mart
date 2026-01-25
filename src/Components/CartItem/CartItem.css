@@ -1,0 +1,128 @@
+.cart-items {
+  width: 80%;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-items h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.cartitems-format-main {
+  display: grid;
+  grid-template-columns: 0.5fr 3fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  font-weight: bold;
+  text-align: center;
+}
+
+.cartitems-format {
+  display: grid;
+  grid-template-columns: 0.5fr 3fr 1fr 1fr 1.8fr 0.5fr;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.carticon-product-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cartitems-remove-icon {
+  width: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cartitems-remove-icon:hover {
+  transform: scale(1.1);
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #e2e2e2;
+}
+
+.cartitems-down {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 40px;
+}
+
+.cartitems-total {
+  width: 320px;
+  border: 1px solid #e2e2e2;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.cartitems-total h2 {
+  margin-bottom: 15px;
+}
+
+.cartitems-total-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #ff4141;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  border-radius: 5px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background-color: #ff5b5b;
+}
+@media (max-width: 768px) {
+  .cartitems-format-main {
+    display: none;
+  }
+
+  .cartitems-format {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0;
+  }
+
+  .carticon-product-icon {
+    width: 100px;
+    margin: auto;
+  }
+
+  .cartitems-format p {
+    font-size: 14px;
+  }
+
+  .cartitems-remove-icon {
+    margin: auto;
+  }
+
+  .cartitems-down {
+    justify-content: center;
+  }
+
+  .cartitems-total {
+    width: 100%;
+  }
+}
+

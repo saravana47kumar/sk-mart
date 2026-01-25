@@ -1,0 +1,23 @@
+.shopcategory-banner {
+  max-height: 290px;
+  width: 150%;
+  border-radius: 10px;
+}
+
+.shopcategory-products {
+  margin-top: 20px;
+}
+
+.shopcategory-loadmore {
+  cursor: pointer;
+  padding: 10px 20px;
+  font-weight: 500;
+}
+#explore_more{
+    width: 220px;
+}
+
+.form-select,
+.form-control {
+  border-radius: 8px;
+}

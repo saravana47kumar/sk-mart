@@ -1,0 +1,65 @@
+
+.new-collection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 90vh;
+    margin-top: 40px;
+}
+.new-collection h1{
+    color: #171717;
+    font-size: 40px;
+    font-weight: 600;
+}
+.new-collection hr{
+    width: 200px;
+    height: 5px;
+    border-radius: 10px;
+    background: #252525;
+}
+.popular-item{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* 🌐 Responsive Design for Mobile (Screen width ≤ 675px) */
+@media screen and (max-width: 675px) {
+  .new-collection {
+    height: auto;
+    margin-top: 20px;
+    padding: 0 10px;
+  }
+
+  .new-collection h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .new-collection hr {
+    width: 120px;
+    height: 3px;
+  }
+
+  .popular-item {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  /* Adjust grid layout inside Bootstrap columns */
+  .new-collection .row {
+    justify-content: center;
+  }
+
+  .new-collection .col-12 {
+    padding: 0 5px;
+  }
+
+  /* Optional: shrink image and spacing in Item component */
+  .new-collection img {
+    width: 100%;
+    height: auto;
+  }
+}
