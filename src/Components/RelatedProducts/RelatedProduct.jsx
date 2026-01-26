@@ -1,5 +1,5 @@
 import './RelatedProduct.css'
-import data_product from '../Assets/all_product/data'
+import data_product from '../assets/all_product/data'
 import Item from '../Item/Item'
 
 const RelatedProduct = () => {
