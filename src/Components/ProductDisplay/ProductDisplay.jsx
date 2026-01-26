@@ -1,7 +1,7 @@
 import './ProductDisplay.css'
 import { useContext } from 'react'
-import star_ico from '../Assets/star_icon.png'
-import star_dull from '../Assets/star_dull_icon.png'
+import star_ico from '../assets/star_icon.png'
+import star_dull from '../assets/star_dull_icon.png'
 import { ShopContext } from '../../Context/ShopContext'
 
 const ProductDisplay = ({ product }) => {
